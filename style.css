@@ -1,108 +1,108 @@
 /* css reset */
-* { 
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /* create variables for colors and fonts */
 :root {
-    --color-primary: hsl(184 100% 22%);
-    --color-secondary: hsl(179 100% 13%);
-    --color-accent: hsl(31 77% 52%);
-    
-    --color-white: hsl(0 0% 95%);
-    --color-white-muted: hsla(0 0% 100% / 0.75);
-    
-    --font-lexend: 'Lexend Deca', sans-serif;
-    --font-big-shoulders: 'Big Shoulders', sans-serif;
+  --color-primary: hsl(184 100% 22%);
+  --color-secondary: hsl(179 100% 13%);
+  --color-accent: hsl(31 77% 52%);
+
+  --color-white: hsl(0 0% 95%);
+  --color-white-muted: hsla(0 0% 100% / 0.75);
+
+  --font-lexend: "Lexend Deca", sans-serif;
+  --font-big-shoulders: "Big Shoulders", sans-serif;
 }
 
 /* set base font */
 html {
-    font-family: var(--font-lexend);
-    font-weight: 400;
+  font-family: var(--font-lexend);
+  font-weight: 400;
 }
 
 body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: var(--color-white);
-    min-height: 100svh;
-    margin-top: 1.3rem;
-    font-size: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-white);
+  min-height: 100svh;
+  /* margin-top: 1.3rem; - left over from when I was trying to make it as accurate as possible to the reference */
+  font-size: 15px;
 }
 
 main {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 62.5svh;
-    width: 64svw;
-    background-color: gray;
-    border-radius: 0.5rem;
-    overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 62.5svh;
+  width: 64svw;
+  background-color: gray;
+  border-radius: 0.5rem;
+  overflow: hidden;
 }
 
 .card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    color: var(--color-white);
-    width: 100%;
-    height: 100%;
-    padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--color-white);
+  width: 100%;
+  height: 100%;
+  padding: 3rem;
 }
 
 .card-header h2 {
-    font-family: var(--font-big-shoulders);
-    font-weight: 800;
-    font-size: 35px;
-    margin-top: 2rem;
+  font-family: var(--font-big-shoulders);
+  font-weight: 800;
+  font-size: 35px;
+  margin-top: 2rem;
 }
 
 .card-text-content {
-    font-weight: 400;
-    line-height: 1.7;
-    margin-bottom: 5rem;
-    margin-top: 2rem;
+  font-weight: 400;
+  line-height: 1.7;
+  margin-bottom: 5rem;
+  margin-top: 2rem;
 }
 
 .card-sedans {
-    background-color: var(--color-accent);
+  background-color: var(--color-accent);
 }
 
 .card-sedans button {
-    color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .card-suvs {
-    background-color: var(--color-primary);
+  background-color: var(--color-primary);
 }
 
 .card-suvs button {
-    color: var(--color-primary);
+  color: var(--color-primary);
 }
 
 .card-luxury {
-    background-color: var(--color-secondary);
+  background-color: var(--color-secondary);
 }
 
 .card-luxury button {
-    color: var(--color-secondary);
+  color: var(--color-secondary);
 }
 
 .card-button {
-    background-color: var(--color-white);
-    font-family: var(--font-lexend);
-    padding: 0.8rem 2rem;
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
-    font-size: 15px;
+  background-color: var(--color-white);
+  font-family: var(--font-lexend);
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
 }
 
 .card-button:hover {
-    background-color: var(--color-white-muted);
+  background-color: var(--color-white-muted);
 }
